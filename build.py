@@ -7,16 +7,16 @@ SITE = "https://gaiasystems.ca"
 
 P = {
     "name": "Ali Reza Farshad Fard", "alt": "Alireza Farshadfard",
-    "headline": "AI Systems Architect · Founder & Head of AI Platform, GaiaSystems™ (GaiaLink AI)",
+    "headline": "AI Systems Architect · Founder & Head of AI Platform, GaiaLink AI",
     "tagline": "LLM platforms · AI agents · MLOps · Responsible AI",
     "location": "Greater Vancouver, British Columbia, Canada",
     "email": "alireza.farshadfard@gmail.com",
     "linkedin": "https://www.linkedin.com/in/a-farshadfard/",
     "company": SITE,
-    "summary": "AI systems engineer and platform leader with 4+ years building and operating production-grade LLM and agent infrastructure on AWS and Azure, and more than a decade in digital growth, content and marketing automation before that. Hands-on with AWS Bedrock, Azure OpenAI, RAG pipelines, multi-agent orchestration, CI/CD, observability and IAM/security, with delivery across Fortune 500 healthcare, SaaS and infrastructure domains. Founder of GaiaLink AI (GaiaSystems™), which builds early-warning, explainable AI for cities, schools and enterprise teams.",
+    "summary": "AI systems engineer and platform leader with 4+ years building and operating production-grade LLM and agent infrastructure on AWS and Azure, and more than a decade in digital growth, content and marketing automation before that. Hands-on with AWS Bedrock, Azure OpenAI, RAG pipelines, multi-agent orchestration, CI/CD, observability and IAM/security, with delivery across Fortune 500 healthcare, SaaS and infrastructure domains. Founder of GaiaLink AI, which builds GaiaSystems™, early-warning, explainable AI for cities, schools and enterprise teams.",
     "about": [
         "I build systems that help people notice what is coming early enough to act: AI that is explainable, keeps humans in charge, and runs reliably in production.",
-        "Today I lead GaiaSystems™ (Gaialink Intelligence Systems Inc.), the company I founded in Surrey, British Columbia in 2024 and incorporated in May 2025. Before that I led AI platform and automation work in healthcare communications, consulted on multi-agent LLM systems for B2B SaaS clients, and spent years on data, growth and brand strategy at large digital businesses.",
+        "Today I lead GaiaLink AI, the company I founded in Surrey, British Columbia in 2024 and incorporated in May 2025. Before that I led AI platform and automation work in healthcare communications, consulted on multi-agent LLM systems for B2B SaaS clients, and spent years on data, growth and brand strategy at large digital businesses.",
     ],
 }
 
@@ -30,7 +30,7 @@ SKILLS = [
 ]
 
 EXP = [
-    ("Founder & Head of AI Platform", "Gaialink Intelligence Systems Inc. (GaiaSystems™ / GaiaLink AI)", "Vancouver, BC", "Jun 2025 – Present", [
+    ("Founder & Head of AI Platform", "GaiaLink AI (GaiaLink Intelligence Systems Inc.)", "Vancouver, BC", "Jun 2025 – Present", [
         "Designed and deployed a production AI/agent platform on AWS using Bedrock for LLM orchestration and GitLab CI/CD with Terraform-managed infrastructure; cut release cycles 40% and accelerated go-to-market 50%.",
         "Built multi-agent systems with event-driven coordination, tool use and memory layers, integrated with enterprise data sources through REST APIs and secure webhook pipelines.",
         "Implemented an observability stack (Grafana dashboards, structured logging, DORA metrics) and IAM/RBAC governance across platform services for 5 enterprise pilot clients.",
@@ -124,7 +124,7 @@ def shell(fname, title, desc, body, ld=None):
 </div></header>
 <main id="main">{body}</main>
 <footer class="foot"><div class="wrap row">
-  <span>© 2026 {P["name"]} · <a href="{SITE}">GaiaSystems™</a></span>
+  <span>© 2026 {P["name"]} · <a href="{SITE}">GaiaLink AI</a></span>
   <span><a href="{P["linkedin"]}" rel="me noopener">LinkedIn</a> · <a href="mailto:{P["email"]}">Email</a> · <a href="contact.html">Contact</a></span>
 </div></footer>
 <script src="assets/site.js" defer></script>
@@ -135,7 +135,7 @@ def shell(fname, title, desc, body, ld=None):
 person_ld = {
     "@context": "https://schema.org", "@type": "Person", "@id": BASE + "#person", "name": P["name"], "alternateName": [P["alt"]],
     "url": BASE, "image": BASE + "assets/portrait-720.webp", "jobTitle": "Founder & Head of AI Platform",
-    "worksFor": {"@type": "Organization", "name": "GaiaSystems", "legalName": "Gaialink Intelligence Systems Inc.", "alternateName": "GaiaLink AI", "url": SITE + "/"},
+    "worksFor": {"@type": "Organization", "name": "GaiaLink AI", "legalName": "GaiaLink Intelligence Systems Inc.", "alternateName": "GaiaSystems", "url": SITE + "/"},
     "address": {"@type": "PostalAddress", "addressRegion": "BC", "addressCountry": "CA"},
     "email": "mailto:" + P["email"], "sameAs": [P["linkedin"], SITE + "/about#founder"],
     "alumniOf": [{"@type": "CollegeOrUniversity", "name": "The University of Manchester"}, {"@type": "CollegeOrUniversity", "name": "Islamic Azad University"}],
@@ -161,7 +161,7 @@ home = f'''
   <div class="stats">
     <div><b>10+ years</b><span>in digital, data and AI</span></div>
     <div><b>AWS · Azure</b><span>production LLM and agent platforms</span></div>
-    <div><b>Founder</b><span>GaiaSystems™ / GaiaLink AI</span></div>
+    <div><b>Founder</b><span>GaiaLink AI</span></div>
     <div><b>Agent Architect</b><span>Founderz Business School, 2026</span></div>
   </div>
 </div></section>
@@ -180,7 +180,7 @@ resume = f'''
   <p class="kicker">Resume</p>
   <h1>{P["name"]}</h1>
   <p class="lead">{H(P["headline"])}</p>
-  <p class="contact-line">{H(P["location"])} · <a href="mailto:{P["email"]}">{P["email"]}</a> · <a href="{P["linkedin"]}" rel="me noopener">linkedin.com/in/a-farshadfard</a> · <a href="{SITE}">gaiasystems.ca</a></p>
+  <p class="contact-line">{H(P["location"])} · <a href="mailto:{P["email"]}">{P["email"]}</a> · <a href="{P["linkedin"]}" rel="me noopener" style="white-space:nowrap">linkedin.com/in/a-farshadfard</a> · <a href="{SITE}">gaiasystems.ca</a></p>
   <div class="ctas no-print"><a class="btn btn-p" href="assets/Ali_Reza_Farshad_Fard_Resume.pdf" download>Download PDF</a><button class="btn btn-o" type="button" data-print>Print</button><a class="btn btn-o" href="contact.html">Contact me</a></div>
 </div></section>
 <section><div class="wrap cv">
@@ -209,7 +209,7 @@ resume = f'''
 # ---------- Projects
 projects = f'''
 <section class="hero sm"><div class="wrap"><p class="kicker">Projects</p><h1>What I am building</h1>
-<p class="lead">Products and platforms from GaiaSystems™ (GaiaLink AI) and earlier work.</p></div></section>
+<p class="lead">Products and platforms from GaiaLink AI and earlier work.</p></div></section>
 <section><div class="wrap">
   <div class="cards two">{"".join(f'<div class="card"><b>{H(t)}</b><p>{H(d)}</p>{f"<a class=more href={u!r}>Learn more →</a>" if u else ""}</div>' for t, d, u in PROJECTS)}</div>
   <h2>Research directions at GaiaLink AI</h2>
@@ -221,20 +221,20 @@ projects = f'''
 # ---------- Contact
 contact = f'''
 <section class="hero sm"><div class="wrap"><p class="kicker">Contact</p><h1>Let's talk</h1>
-<p class="lead">For AI platform roles and contracts, speaking, or partnerships with GaiaSystems™.</p></div></section>
+<p class="lead">For AI platform roles and contracts, speaking, or partnerships with GaiaLink AI.</p></div></section>
 <section><div class="wrap contact">
   <a class="card" href="mailto:{P["email"]}"><b>Email</b><span>{P["email"]}</span></a>
   <a class="card" href="{P["linkedin"]}" rel="me noopener"><b>LinkedIn</b><span>linkedin.com/in/a-farshadfard</span></a>
-  <a class="card" href="{SITE}/contact"><b>GaiaSystems™</b><span>Demos, partnerships and investor enquiries</span></a>
-  <a class="card" href="{SITE}/about#founder"><b>Founder story</b><span>Why I started GaiaSystems™</span></a>
+  <a class="card" href="{SITE}/contact"><b>GaiaLink AI</b><span>Demos, partnerships and investor enquiries</span></a>
+  <a class="card" href="{SITE}/about#founder"><b>Founder story</b><span>Why I started GaiaLink AI</span></a>
 </div></section>
 '''
 
 pages = [
-    ("index.html", f"{P['name']} | AI Systems Architect & Founder, GaiaSystems™", "Ali Reza Farshad Fard (Alireza Farshadfard): AI systems architect, founder of GaiaSystems™ (GaiaLink AI), LLM platforms, AI agents and MLOps in Vancouver, BC.", home, person_ld),
+    ("index.html", f"{P['name']} | AI Systems Architect & Founder, GaiaLink AI", "Ali Reza Farshad Fard (Alireza Farshadfard): AI systems architect, founder of GaiaLink AI, building GaiaSystems™, LLM platforms, AI agents and MLOps in Vancouver, BC.", home, person_ld),
     ("resume.html", f"Resume: {P['name']}, AI Systems Architect", "Resume of Ali Reza Farshad Fard: AI platform leadership, AWS Bedrock and Azure OpenAI, AI agents, MLOps, Agent Architect certification, education and publications.", resume, person_ld),
-    ("projects.html", f"Projects: {P['name']}", "Projects by Ali Reza Farshad Fard: EarthOS, GaiaThinker, CivicOS, SalesOS and AI platforms built at GaiaSystems (GaiaLink AI).", projects, None),
-    ("contact.html", f"Contact {P['name']}", "Contact Ali Reza Farshad Fard for AI platform roles, contracts, speaking and partnerships with GaiaSystems.", contact, None),
+    ("projects.html", f"Projects: {P['name']}", "Projects by Ali Reza Farshad Fard: EarthOS, GaiaThinker, CivicOS, SalesOS and AI platforms built at GaiaLink AI.", projects, None),
+    ("contact.html", f"Contact {P['name']}", "Contact Ali Reza Farshad Fard for AI platform roles, contracts, speaking and partnerships with GaiaLink AI.", contact, None),
 ]
 for f, t, d, b, ld in pages:
     open(os.path.join(OUT, f), "w", encoding="utf-8").write(shell(f, t, d, b, ld))
